@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strona Mikolajkowa</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="skrypty/kokoro.js"></script>
+    <script src="skrypty/button.js"></script>
+    <script src="skrypty/zmianabutton.js"></script>
+    <script src="skrypty/powiatanie.js"></script>
+    <script src="skrypty/film.js" defer></script>
+</head>
+<body>
+    <header onmouseover="zmianakoloru()" onmouseleave="zmianakoloru2()">
+    <h1 id="napis">STRONA MIKOŁAJKOWA</h1>
+  </header>
+        <nav id="nawigacja">
+            <input type="button" value="HOME" onmouseleave="zmiana()" onclick="klikaj()"><br><br>
+            <input type="button" value="O ŚWIĘTACH" onclick="klikaj2()" id="oswietach""><br><br>
+            <input type="button" value="GALERIA" onclick="klikaj3()" id="galeria"><br><br>
+            <input type="button" value="SKLEP" onclick="klikaj4()" id="sklep"><br><br>
+            <input type="button" value="TRASA MIKŁAJA" onclick="klikaj5()" id="trasa"><br><br>
+
+        </nav>
+        <main>
+            
+            
+<section>
+    <h1>Przywitaj się z Mikołajem!</h1>
+    
+
+    <label for="imie">Podaj imię:</label>
+    <input type="text" id="imie" size="70">
+
+    <div class="uczynki">
+        <h2>Zaznacz swoje dobre uczynki:</h2>
+
+        <label>
+            <input type="checkbox" id="pomoc" name="uczynki" value="pomoc">
+            Pomogłem komuś w potrzebie
+        </label>
+
+        <label>
+            <input type="checkbox" id="prezent" name="uczynki" value="prezent">
+            Podarowałem komuś prezent
+        </label>
+
+        <label>
+            <input type="checkbox" id="dobro" name="uczynki" value="dobro">
+            Byłem/-am miły/-a i życzliwy/-a dla innych
+        </label>
+
+        <label>
+            <input type="checkbox" id="dom" name="uczynki" value="dom">
+            Pomogłem/-am rodzicom w obowiązkach domowych
+        </label>
+    </div>
+
+    <input type="button" class="przycisk-mikolaj" value="Przywitaj się z Mikołajem!" onclick="powitanie()">
+    <div id="wynik"></div>
+
+
+    <input type="button" 
+       value="Obejrzyj film" 
+       class="przycisk-film" 
+       onclick="otworzFilm()">
+</section>
+
+            
+            <aside>
+                <img src="gif/gif1.gif" class="gif-aside">
+                <img src="gif/gif2.gif" class="gif-aside">
+                <img src="gif/gif3.gif" class="gif-aside">
+            </aside>
+        </main>
+
+        <footer>
+            <p>© 2026 Dana Bishko | Strona Mikołajkowa </p>
+        </footer>
+    
+    
+</body>
+</html>

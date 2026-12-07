@@ -1,0 +1,77 @@
+```html
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Świętach</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="skrypty/kokoro.js"></script>
+    <script src="skrypty/button.js"></script>
+    <script src="skrypty/zmianabutton.js"></script>
+    <script src="skrypty/powiatanie.js"></script>
+    <script src="skrypty/film.js" defer></script>
+    <script src="skrypty/odliczanie.js"></script>
+</head>
+
+<body>
+
+    <header onmouseover="zmianakoloru()" onmouseleave="zmianakoloru2()">
+        <h1 id="napis">STRONA MIKOŁAJKOWA</h1>
+    </header>
+
+    <nav id="nawigacja">
+        <input type="button" value="HOME" onclick="klikaj()"><br><br>
+        <input type="button" value="O ŚWIĘTACH" onclick="klikaj2()"><br><br>
+        <input type="button" value="GALERIA" onclick="klikaj3()"><br><br>
+        <input type="button" value="SKLEP" onclick="klikaj4()"><br><br>
+        <input type="button" value="TRASA MIKOŁAJA" onclick="klikaj5()">
+    </nav>
+
+    <main>
+
+        <div class="okno-odliczania">
+            <h2>Do Świąt Bożego Narodzenia pozostało:</h2>
+
+            <div id="odliczanie">
+                <div class="czas">
+                    <span id="dni">0</span>
+                    <p>DNI</p>
+                </div>
+
+                <div class="czas">
+                    <span id="godziny">0</span>
+                    <p>GODZIN</p>
+                </div>
+
+                <div class="czas">
+                    <span id="minuty">0</span>
+                    <p>MINUT</p>
+                </div>
+
+                <div class="czas">
+                    <span id="sekundy">0</span>
+                    <p>SEKUND</p>
+                </div>
+            </div>
+        </div>
+
+        <img class="snieg" src="zdjecia/snieg.jpg" alt="snieg">
+
+        <aside>
+            <img src="gif/gif1.gif" class="gif-aside">
+            <img src="gif/gif2.gif" class="gif-aside">
+            <img src="gif/gif3.gif" class="gif-aside">
+        </aside>
+
+    </main>
+
+    <footer>
+            <p>© 2026 Dana Bishko | Strona Mikołajkowa </p>
+        </footer>
+
+</body>
+</html>
+```

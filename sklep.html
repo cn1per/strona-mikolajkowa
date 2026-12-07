@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strona Mikolajkowa</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="skrypty/kokoro.js"></script>
+    <script src="skrypty/button.js"></script>
+    <script src="skrypty/zmianabutton.js"></script>
+    <script src="skrypty/powiatanie.js"></script>
+    <script src="skrypty/film.js" defer></script>
+    <script src="skrypty/ceny.js"></script>
+</head>
+<body>
+    <header onmouseover="zmianakoloru()" onmouseleave="zmianakoloru2()">
+    <h1 id="napis">STRONA MIKOŁAJKOWA</h1>
+  </header>
+        <nav id="nawigacja">
+            <input type="button" value="HOME" onmouseleave="zmiana()" onclick="klikaj()"><br><br>
+            <input type="button" value="O ŚWIĘTACH" onclick="klikaj2()" id="oswietach""><br><br>
+            <input type="button" value="GALERIA" onclick="klikaj3()" id="galeria"><br><br>
+            <input type="button" value="SKLEP" onclick="klikaj4()" id="sklep"><br><br>
+            <input type="button" value="TRASA MIKŁAJA" onclick="klikaj5()" id="trasa"><br><br>
+
+        </nav>
+        <main>
+            
+            <<div class="slodycze">
+
+    <div class="produkty-lewe">
+
+        <section class="karta-slodyczy">
+            <img src="slodycze/slodycz1.jpg" alt="Pierniczki" onclick="pokazCene('12,99 zł')">
+            <h2>Pierniczki świąteczne</h2>
+            <p>Tradycyjne pierniczki w świątecznych kształtach.</p>
+        </section>
+
+        <section class="karta-slodyczy">
+            <img src="slodycze/slodycz2.jpg" alt="Lizaki" onclick="pokazCene('19,99 zł')">
+            <h2>Lizaki świąteczne</h2>
+            <p>Słodkie lizaki idealne na Mikołajki.</p>
+        </section>
+
+    </div>
+
+    <div class="tekst-sklepu">
+
+    <div class="naglowek-zamowienia">
+        <span class="ozdoba">❄ ✧ ❄</span>
+        <h1>Świąteczny sklep</h1>
+        <p>Zamów swoje ulubione słodycze!</p>
+    </div>
+
+    <form class="formularz-zamowienia">
+
+        <h2>🎁 Formularz zamówienia</h2>
+
+        <div class="pole-formularza">
+            <label for="imie">Twoje imię:</label>
+            <input
+                type="text"
+                id="imie"
+                name="imie"
+                placeholder="Wpisz swoje imię"
+                required
+            >
+        </div>
+
+        <div class="pole-formularza">
+            <label for="produkt">Wybierz słodycze:</label>
+            <select id="produkt" name="produkt" required>
+                <option value="">-- Wybierz produkt --</option>
+                <option value="Pierniczki świąteczne">Pierniczki świąteczne</option>
+                <option value="Lizaki świąteczne">Lizaki świąteczne</option>
+                <option value="Czekoladki">Czekoladki</option>
+                <option value="Babeczki świąteczne">Babeczki świąteczne</option>
+            </select>
+        </div>
+
+        <div class="pole-formularza">
+            <label for="ilosc">Ilość sztuk:</label>
+            <input
+                type="number"
+                id="ilosc"
+                name="ilosc"
+                min="1"
+                max="99"
+                value="1"
+                required
+            >
+        </div>
+
+        <div class="pole-formularza">
+            <label for="uwagi">Dodatkowe uwagi:</label>
+            <textarea
+                id="uwagi"
+                name="uwagi"
+                placeholder="Napisz coś dodatkowego..."
+                rows="2"
+            ></textarea>
+        </div>
+
+        <button type="submit" class="przycisk-zamowienia">
+            🎄 ZŁÓŻ ZAMÓWIENIE
+        </button>
+
+        <p class="informacja-zamowienia">
+            Dziękujemy za odwiedzenie naszego świątecznego sklepu!
+        </p>
+
+    </form>
+    
+
+</div>
+
+    <div class="produkty-prawe">
+
+        <section class="karta-slodyczy">
+            <img src="slodycze/slodycz3.jpg" alt="Czekoladki" onclick="pokazCene('8,99 zł')">
+            <h2>Czekoladki</h2>
+            <p>Wyjątkowa słodka kompozycja czekoladowa.</p>
+        </section>
+
+        <section class="karta-slodyczy">
+            <img src="slodycze/slodycz4.webp" alt="Babeczki" onclick="pokazCene('14,99 zł')">
+            <h2>Babeczki świąteczne</h2>
+            <p>Świąteczne babeczki pełne słodkiego smaku.</p>
+        </section>
+
+    </div>
+
+</div>
+
+<div id="okno-ceny" class="okno-ceny" onclick="zamknijCene()">
+
+    <div class="zawartosc-ceny" onclick="event.stopPropagation()">
+
+        <span class="zamknij" onclick="zamknijCene()">×</span>
+
+        <div class="ikona-ceny">🎁</div>
+
+        <h2>Świąteczna oferta</h2>
+
+        <p class="opis-ceny">Cena wybranego produktu:</p>
+
+        <p id="cena-produktu"></p>
+
+        <div class="dekoracja-ceny">❄ ✧ ❄ ✧ ❄</div>
+
+        <button onclick="zamknijCene()">POWRÓT DO SKLEPU</button>
+
+    </div>
+
+</div>
+
+
+            
+            <aside>
+                <img src="gif/gif1.gif" class="gif-aside">
+                <img src="gif/gif2.gif" class="gif-aside">
+                <img src="gif/gif3.gif" class="gif-aside">
+            </aside>
+        </main>
+
+        <footer>
+            <p>© 2026 Dana Bishko | Strona Mikołajkowa </p>
+        </footer>
+    
+    
+</body>
+</html>

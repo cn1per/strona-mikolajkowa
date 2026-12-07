@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strona Mikolajkowa</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="skrypty/kokoro.js"></script>
+    <script src="skrypty/button.js"></script>
+    <script src="skrypty/zmianabutton.js"></script>
+    <script src="skrypty/powiatanie.js"></script>
+    <script src="skrypty/film.js" defer></script>
+</head>
+<body>
+    <header onmouseover="zmianakoloru()" onmouseleave="zmianakoloru2()">
+    <h1 id="napis">STRONA MIKOŁAJKOWA</h1>
+  </header>
+        <nav id="nawigacja">
+            <input type="button" value="HOME" onmouseleave="zmiana()" onclick="klikaj()"><br><br>
+            <input type="button" value="O ŚWIĘTACH" onclick="klikaj2()" id="oswietach""><br><br>
+            <input type="button" value="GALERIA" onclick="klikaj3()" id="galeria"><br><br>
+            <input type="button" value="SKLEP" onclick="klikaj4()" id="sklep"><br><br>
+            <input type="button" value="TRASA MIKOŁAJA" onclick="klikaj5()" id="trasa"><br><br>
+
+        </nav>
+        <main>
+        
+
+            
+            <aside>
+                <img src="gif/gif1.gif" class="gif-aside">
+                <img src="gif/gif2.gif" class="gif-aside">
+                <img src="gif/gif3.gif" class="gif-aside">
+            </aside>
+        </main>
+
+        <footer>
+            <p>© 2026 Dana Bishko | Strona Mikołajkowa </p>
+        </footer>
+    
+    
+</body>
+</html>
